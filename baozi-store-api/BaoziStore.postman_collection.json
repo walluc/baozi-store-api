@@ -65,7 +65,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"nome\": \"Baozi de Carne de Porco\",\n  \"preco\": 8.5,\n  \"estoque\": true\n}",
+              "raw": "{\n  \"nome\": \"Baozi de Carne de Porco\",\n  \"preco\": 8.50,\n  \"estoque\": true\n}",
               "options": {
                 "raw": {
                   "language": "json"
